@@ -7,5 +7,87 @@
             "All images loaded in acopena2017/acopena project"
         ]
     },
-    "items": []
+    "items": [
+        {
+            "id": "https://acopena2017.github.io/acopena/images/e002399030/canvas/",
+            "type": "Canvas",
+            "label": {
+                "none": [
+                    "e002399030"
+                ]
+            },
+            "height": 1296,
+            "width": 1000,
+            "items": [
+                {
+                    "id": "https://acopena2017.github.io/acopena/images/e002399030/annotation/AnnoPage",
+                    "type": "AnnotationPage",
+                    "items": [
+                        {
+                            "id": "https://acopena2017.github.io/acopena/images/e002399030/annotation/",
+                            "type": "Annotation",
+                            "motivation": "painting",
+                            "body": {
+                                "id": "https://acopena2017.github.io/acopena/images/e002399030/full/full/0/default.jpg",
+                                "type": "Image",
+                                "service": [
+                                    {
+                                        "tiles": [
+                                            {
+                                                "scaleFactors": [
+                                                    32,
+                                                    16,
+                                                    8,
+                                                    4,
+                                                    2,
+                                                    1
+                                                ],
+                                                "width": 1024,
+                                                "height": 1024
+                                            }
+                                        ],
+                                        "protocol": "http://iiif.io/api/image",
+                                        "sizes": [
+                                            {
+                                                "width": 32,
+                                                "height": 41
+                                            },
+                                            {
+                                                "width": 63,
+                                                "height": 81
+                                            },
+                                            {
+                                                "width": 125,
+                                                "height": 162
+                                            },
+                                            {
+                                                "width": 250,
+                                                "height": 324
+                                            },
+                                            {
+                                                "width": 500,
+                                                "height": 648
+                                            },
+                                            {
+                                                "width": 1000,
+                                                "height": 1296
+                                            }
+                                        ],
+                                        "profile": "http://iiif.io/api/image/2/level0.json",
+                                        "width": 1000,
+                                        "@id": "https://acopena2017.github.io/acopena/images/e002399030",
+                                        "@context": "http://iiif.io/api/image/2/context.json",
+                                        "height": 1296,
+                                        "@type": "ImageService2"
+                                    }
+                                ],
+                                "format": "image/jpeg"
+                            },
+                            "target": "https://acopena2017.github.io/acopena/images/e002399030/canvas/"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
 }
